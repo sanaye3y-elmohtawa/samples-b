@@ -561,6 +561,8 @@ footer{padding:30px 0 46px;text-align:center;font-family:var(--ar);font-size:10p
   function measure(){ m=metrics(); range=Math.max(1, window.innerHeight*0.9); }
   measure();
   window.addEventListener('resize',function(){ measure(); onScroll(); });
+  if(document.fonts&&document.fonts.ready){ document.fonts.ready.then(function(){ measure(); onScroll(); }); }
+  window.addEventListener('load',function(){ measure(); onScroll(); });
 
   function onScroll(){
     var y=window.scrollY||window.pageYOffset;
