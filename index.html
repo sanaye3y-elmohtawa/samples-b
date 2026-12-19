@@ -1,0 +1,588 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f7f4ef">
+<title>صنايعي المحتوى</title>
+<meta name="description" content="Mustafa Mahmoud, صنايعي المحتوى. Content strategist, content marketer and content lead.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f4ef; --ink:#14120f; --accent:#b4531f; --line:#e0d8ce; --muted:#8a8177;
+  --serif:Georgia,"Times New Roman",serif;
+  --ar:"IBM Plex Sans Arabic",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --ruqaa:"Aref Ruqaa",Georgia,serif;
+  --pad:clamp(22px,7vw,120px);
+  --head:64px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.lbl{display:block;font-family:var(--ar);font-size:10px;letter-spacing:.24em;color:var(--accent);font-weight:600;margin-bottom:12px}
+
+/* the header: only the nav; the word itself docks here */
+header.top{position:fixed;inset-inline:0;top:0;height:var(--head);z-index:30;display:flex;align-items:center;
+  padding:0 var(--pad);pointer-events:none}
+header.top .bg{position:absolute;inset:0;background:rgba(247,244,239,.92);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);opacity:0;transition:opacity .4s ease}
+header.top.solid .bg{opacity:1}
+header.top nav{margin-inline-start:auto;display:flex;gap:clamp(14px,2.4vw,30px);font-family:var(--ar);
+  font-size:11px;letter-spacing:.18em;opacity:0;transform:translateY(-6px);transition:opacity .45s ease,transform .45s ease;pointer-events:auto}
+header.top.solid nav{opacity:1;transform:none}
+header.top nav a{text-decoration:none;color:var(--muted)}
+header.top nav a:hover{color:var(--ink)}
+
+/* the word that becomes the logo */
+#word{position:fixed;top:0;left:0;transform-origin:0 0;z-index:40;font-family:var(--ruqaa);font-weight:700;
+  font-size:clamp(52px,12vw,150px);line-height:1;letter-spacing:0;white-space:nowrap;
+  will-change:transform;pointer-events:none;
+  animation:intro 1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes intro{from{opacity:0;filter:blur(6px)}to{opacity:1;filter:none}}
+
+/* hero spacer */
+.hero{height:175vh}
+.hero .hint{position:fixed;inset-inline:0;bottom:26px;text-align:center;font-family:var(--ar);font-size:10px;
+  letter-spacing:.4em;color:var(--muted);z-index:35;transition:opacity .4s ease}
+.hero .hint.off{opacity:0}
+
+main{position:relative;z-index:10;background:var(--bg)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(60px,9vh,120px) 0}
+.eyebrow{font-family:var(--ar);font-size:11px;letter-spacing:.26em;color:var(--accent);font-weight:600;margin:0 0 26px}
+
+/* intro */
+.intro{padding-top:6vh}
+.intro .lead{font-size:clamp(26px,3.6vw,50px);line-height:1.24;margin:0 0 40px;max-width:22ch}
+.intro .lead em{font-style:italic;color:var(--accent)}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,70px);align-items:center}
+.intro-grid img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.intro-copy p{font-family:var(--ar);font-size:clamp(14px,1.2vw,16px);line-height:1.95;color:#3d3630;margin:0 0 16px;max-width:46ch}
+.kicker{font-family:var(--ar);font-size:11px;letter-spacing:.22em;color:var(--accent);font-weight:600;margin:0 0 20px}
+
+/* work */
+.case{border-top:1px solid var(--line);padding:clamp(34px,5vh,64px) 0}
+.case:last-of-type{border-bottom:1px solid var(--line)}
+.case-head{display:flex;align-items:baseline;gap:16px}
+.case-head .num{font-family:var(--ar);font-size:11px;letter-spacing:.2em;color:var(--muted)}
+.case-head h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.4vw,46px);line-height:1.1;margin:0}
+.case .lead{font-family:var(--serif);font-style:italic;font-size:clamp(17px,1.9vw,24px);line-height:1.4;margin:14px 0 26px;max-width:40ch;color:#2b251f}
+.case-media{display:grid;grid-template-columns:1.35fr 1fr;gap:10px;align-items:start}
+.case-media figure{margin:0;overflow:hidden;background:#ece5dc}
+.case-media .main img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.strip{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.strip img{width:100%;aspect-ratio:1/1;object-fit:cover}
+details{margin-top:22px}
+summary{list-style:none;cursor:pointer;display:inline-flex;gap:8px;align-items:center;font-family:var(--ar);
+  font-size:11px;letter-spacing:.2em;color:var(--accent);font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"→";transition:transform .3s}
+details[open] summary::after{transform:rotate(90deg)}
+.case-body{padding-top:26px;max-width:76ch}
+.copy p{font-family:var(--ar);font-size:clamp(14px,1.15vw,15.5px);line-height:1.95;color:#39322c;margin:0 0 14px}
+.copy .ticks{list-style:none;margin:0 0 16px;padding:0}
+.copy .ticks li{font-family:var(--ar);font-size:clamp(14px,1.15vw,15.5px);line-height:1.95;color:#39322c;padding-inline-start:14px;position:relative}
+.copy .ticks li::before{content:"";position:absolute;inset-inline-start:0;top:.9em;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.copy .flow{font-family:var(--serif);font-size:clamp(17px,1.8vw,22px)}
+.role{font-family:var(--ar);font-size:11.5px;line-height:2;color:var(--muted);margin:24px 0 0;border-top:1px solid var(--line);padding-top:16px}
+.result{margin-top:24px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:16px;margin-bottom:12px}
+.stat b{display:block;font-family:var(--serif);font-size:clamp(26px,3vw,40px);line-height:1}
+.stat span{display:block;font-family:var(--ar);font-size:9.5px;letter-spacing:.2em;color:var(--muted);margin-top:8px}
+.res-prose p{font-family:var(--ar);font-size:12.5px;line-height:1.9;color:#4c443c;margin:0 0 6px}
+blockquote{margin:26px 0 0;padding:20px 24px;border-inline-start:2px solid var(--accent)}
+blockquote p{font-family:var(--serif);font-style:italic;font-size:clamp(16px,1.7vw,21px);line-height:1.5;margin:0 0 6px}
+
+/* who */
+.who{border-top:1px solid var(--line)}
+.big{font-family:var(--serif);font-size:clamp(24px,3.2vw,42px);line-height:1.25;margin:0 0 8px}
+.steps{margin:26px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:2px 26px}
+.step{font-family:var(--ar);font-size:clamp(13px,1.2vw,15px);line-height:2.2;color:#3d3630;margin:0}
+.end{font-family:var(--serif);font-size:clamp(20px,2.4vw,32px);line-height:1.4;margin:24px 0 0}
+.end:last-child{color:var(--accent)}
+
+/* caps */
+.caps{border-top:1px solid var(--line)}
+.caps-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(20px,3vw,50px)}
+.cap{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;padding-top:18px;border-top:1px solid var(--line)}
+.cap .n{font-family:var(--ar);font-size:10px;letter-spacing:.2em;color:var(--accent);padding-top:5px}
+.cap h3{font-family:var(--serif);font-weight:400;font-size:clamp(19px,2vw,25px);margin:0}
+.cap p{grid-column:2;font-family:var(--ar);font-size:clamp(12.5px,1.1vw,14px);line-height:1.9;color:#4c443c;margin:8px 0 0}
+
+/* brands */
+.brands{border-top:1px solid var(--line)}
+.brands h2{font-family:var(--serif);font-size:clamp(26px,3.4vw,44px);font-weight:400;margin:0 0 6px}
+.brands .sub{font-family:var(--ar);font-size:11px;letter-spacing:.2em;color:var(--muted);margin:0 0 4px}
+.brands .sub:last-of-type{margin-bottom:32px}
+.logos{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.logos img{width:clamp(72px,20vw,104px);aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid var(--line);padding:10px;filter:grayscale(1);opacity:.8;transition:.3s}
+.logos img:hover{filter:none;opacity:1}
+
+/* contact */
+.contact{border-top:1px solid var(--line);text-align:center;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:10vh 0}
+.contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(22px,3vw,40px);line-height:1.3;margin:0 auto 26px;max-width:26ch}
+.contact .word{font-family:var(--ruqaa);font-size:clamp(28px,4vw,46px);margin:0 0 4px}
+.contact .roles{font-family:var(--ar);font-size:10px;letter-spacing:.24em;color:var(--muted);margin:0 0 30px}
+.links{display:flex;flex-wrap:wrap;gap:12px 26px;justify-content:center;font-family:var(--ar);font-size:13px}
+.links a{text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:2px}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+footer{padding:30px 0 46px;text-align:center;font-family:var(--ar);font-size:10px;letter-spacing:.2em;color:var(--muted)}
+
+@media (max-width:900px){
+  .intro-grid,.case-media,.caps-grid{grid-template-columns:1fr}
+  .strip{grid-template-columns:1fr 1fr 1fr}
+  .case-body{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  #word{animation:none}
+  header.top nav{transition:none}
+}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="bg"></div>
+  <nav><a href="#work">WORK</a><a href="#caps">SKILLS</a><a href="#contact">CONTACT</a></nav>
+</header>
+
+<div id="word">صنايعي المحتوى</div>
+<div class="hero" id="hero"></div>
+
+<main>
+<section class="intro" id="intro">
+  <div class="wrap">
+    <p class="eyebrow">MUSTAFA MAHMOUD</p>
+    <p class="lead" dir="auto">I don't just write what a brand says. <em>I figure out why it should be said in the first place.</em></p>
+    <div class="intro-grid">
+      <div class="intro-copy">
+        <p class="kicker">I STARTED IN SALES.</p>
+        <p dir="auto">I STARTED IN SALES.</p><p dir="auto">Before I learned how to build content, I learned how people make decisions.</p><p dir="auto">Then, in 2023, I moved fully into content marketing — bringing that sales mindset with me.</p><p dir="auto">Since then, I've worked across 40+ brands, helping businesses turn ideas into content, campaigns, and communication systems that people actually respond to.</p>
+      </div>
+      <figure style="margin:0"><img src="https://sanaye3y-elmohtawa.github.io/assets/me-chess-D_fOcoEw.jpg" alt="" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    
+  <article class="case" id="case-01">
+    <div class="case-head">
+      <span class="num">01</span>
+      <h3 dir="auto">Calo</h3>
+    </div>
+    <p class="lead" dir="auto">When the footage already has a story, your job is to find it.</p>
+    <div class="case-media">
+      <figure class="main"><img src="https://sanaye3y-elmohtawa.github.io/assets/calo-views-7k-CyBeYp-X.jpg" alt="" loading="lazy"></figure>
+      <div class="strip"><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/calo-views-9k-DjQVyu7W.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/calo-views-14k-BFnYiFzo.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/calo-views-6k-DGT5krJS.jpg" alt="" loading="lazy"></figure></div>
+    </div>
+    <details>
+      <summary><span>See the full story</span></summary>
+      <div class="case-body">
+        <div class="copy"><p dir="auto">Calo is already a familiar name in Saudi Arabia.</p>
+<p dir="auto">So the challenge wasn't simply to make another food campaign.</p>
+<p dir="auto">It was to make people care about the people behind the transformation.</p>
+<p dir="auto">The project followed three people who had lost 100 kg collectively.</p>
+<p dir="auto">We had around two hours of raw footage.</p>
+<p dir="auto">The final story had to fit into roughly 30 minutes.</p>
+<p dir="auto">That meant the real work happened before the edit.</p>
+<p dir="auto">I built the interview-question framework, studied the participants' stories, identified the emotional turning points, and turned them into scripts designed to hold attention.</p>
+<p dir="auto">The result was a storytelling system built around real transformation rather than generic fitness claims.</p>
+<p dir="auto">From “Fuel of Achievement” to “Calo Heroes” and “A Day in the Life with Calo,” the content was designed to make the audience see the person before the product.</p></div>
+        <p class="role" dir="auto"><span class="lbl">MY ROLE</span>Reels Scripts · Storytelling · Interview Framework · Emotional Copy · Marketing Angles · Campaign Ideas</p>
+        <div class="result"><span class="lbl">THE RESULT</span><div class="stats"><div class="stat"><b dir="auto">37.5K</b><span dir="auto">VIEWS</span></div><div class="stat"><b dir="auto">298</b><span dir="auto">LIKES</span></div><div class="stat"><b dir="auto">28</b><span dir="auto">COMMENTS</span></div></div><div class="res-prose"><p dir="auto">The four reels reached approximately 37.5K views,</p><p dir="auto">with 298 likes and 28 comments.</p></div></div>
+        <blockquote><p dir="auto">Good storytelling doesn't start with the script.</p><p dir="auto">It starts with knowing what story is hiding inside the material.</p></blockquote>
+      </div>
+    </details>
+  </article>
+
+  <article class="case" id="case-02">
+    <div class="case-head">
+      <span class="num">02</span>
+      <h3 dir="auto">Iaspis Liege</h3>
+    </div>
+    <p class="lead" dir="auto">A brand doesn't find its voice after launch. It launches with one.</p>
+    <div class="case-media">
+      <figure class="main"><img src="https://sanaye3y-elmohtawa.github.io/assets/ias-g1-k5wmCfJm.jpg" alt="" loading="lazy"></figure>
+      <div class="strip"><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/ias-g4-CisQEdpg.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/ias-g7-D-ogXGFg.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/ias-g10-Dtkx-KTS.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/ias-g13-Cgy-zAWY.jpg" alt="" loading="lazy"></figure></div>
+    </div>
+    <details>
+      <summary><span>See the full story</span></summary>
+      <div class="case-body">
+        <div class="copy"><p dir="auto">Iaspis Liege was different.</p>
+<p dir="auto">There wasn't an established voice waiting for me to continue.</p>
+<p dir="auto">We were building one.</p>
+<p dir="auto">From the story behind the name — inspired by jasper, from raw stone to polished gem — to the way the brand introduced its products, every word had to make the brand feel like itself.</p>
+<p dir="auto">I worked on the brand story, progressive captions, content calendar, photography direction, teaser direction, video shot lists, landing page, Instagram highlights, and the verbal identity that connected everything together.</p>
+<p dir="auto">I also directed the designers, moderation, and editing to make sure the words and visuals were telling the same story.</p>
+<p dir="auto">The goal wasn't to make a waffle brand that looked good on Instagram.</p>
+<p dir="auto">It was to make a brand people could recognize before they even saw the logo.</p></div>
+        <p class="role" dir="auto"><span class="lbl">MY ROLE</span>Brand Strategy · Verbal Identity · Content Strategy · Brand Story · Content Calendar · Creative Direction · Photography Direction · Landing Page · Social Content</p>
+        <div class="result"><span class="lbl">THE RESULT</span><div class="stats"><div class="stat"><b dir="auto">515</b><span dir="auto">FOLLOWERS</span></div><div class="stat"><b dir="auto">78</b><span dir="auto">POSTS</span></div></div><div class="res-prose"><p dir="auto">Through a strong content strategy and its execution, within about four months, the shop opened, became well known,</p><p dir="auto">and now sells online as well as in store.</p><p dir="auto">The Instagram account stands at 515 followers across 78 posts.</p></div></div>
+        <blockquote><p dir="auto">A brand voice isn't a collection of captions.</p><p dir="auto">It's the personality behind every customer interaction.</p></blockquote>
+      </div>
+    </details>
+  </article>
+
+  <article class="case" id="case-03">
+    <div class="case-head">
+      <span class="num">03</span>
+      <h3 dir="auto">Moftaahk</h3>
+    </div>
+    <p class="lead" dir="auto">Sometimes content doesn't need more creativity.</p>
+    <div class="case-media">
+      <figure class="main"><img src="https://sanaye3y-elmohtawa.github.io/assets/moft-fb-1-BwUHt32r.jpg" alt="" loading="lazy"></figure>
+      <div class="strip"><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/moft-fb-3-B0R3jhTC.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/moft-fb-2-C5LmtMzP.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/moft-fb-8-AO_A9Tnt.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/moft-fb-7-Dzd5rUXC.jpg" alt="" loading="lazy"></figure></div>
+    </div>
+    <details>
+      <summary><span>See the full story</span></summary>
+      <div class="case-body">
+        <div class="copy"><p dir="auto">It needs a better connection to the business.</p>
+<p dir="auto">Moftaahk sold software and Office subscriptions at prices below the official rates.</p>
+<p dir="auto">My job wasn't to fill a calendar.</p>
+<p dir="auto">It was to understand what made people buy.</p>
+<p dir="auto">I built the content strategy around audience segments, competitors, customer personas, the buying journey, and specific product angles.</p>
+<p dir="auto">Then we turned that thinking into execution:</p>
+<ul class="ticks"><li dir="auto">A complete content strategy</li><li dir="auto">A “10 Reels in 10 Days” campaign</li><li dir="auto">Sales video scripts</li><li dir="auto">LinkedIn Premium audience segmentation</li></ul>
+<p dir="auto">And a working system for turning product benefits into reasons to act.</p>
+<p dir="auto">The business started at around EGP 70K in monthly sales.</p>
+<p dir="auto">The first month saw growth of more than 400%.</p>
+<p dir="auto">Then monthly sales reached:</p>
+<p class="flow" dir="auto">EGP 300K → EGP 400K → EGP 700K → 1M+</p>
+<p dir="auto">The founder personally confirmed a month exceeding EGP 300K, and the business later crossed the EGP 1M monthly mark in the third month.</p></div>
+        <p class="role" dir="auto"><span class="lbl">MY ROLE</span>Content Strategy · Conversion Strategy · Audience Research · Customer Journey · Competitor Analysis · Sales Scripts · Campaign Strategy</p>
+        <div class="result"><span class="lbl">THE RESULT</span><div class="res-prose"><p dir="auto">Monthly sales grew from around EGP 70K to EGP 1M+,</p><p dir="auto">with growth of more than 400% in the first month.</p></div></div>
+        <blockquote><p dir="auto">When content understands the business, it stops being “content.”</p><p dir="auto">It becomes part of the growth engine.</p></blockquote>
+      </div>
+    </details>
+  </article>
+
+  <article class="case" id="case-04">
+    <div class="case-head">
+      <span class="num">04</span>
+      <h3 dir="auto">Al Qasr Group</h3>
+    </div>
+    <p class="lead" dir="auto">Real estate is rarely short of things to say.</p>
+    <div class="case-media">
+      <figure class="main"><img src="https://sanaye3y-elmohtawa.github.io/assets/qasr-1-Bpx9xdDI.jpg" alt="" loading="lazy"></figure>
+      <div class="strip"><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/qasr-2-QMdSjstY.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/qasr-3-NYfvyGyZ.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/qasr-4-DLsvXZwW.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/qasr-5-Cyduc2I7.jpg" alt="" loading="lazy"></figure></div>
+    </div>
+    <details>
+      <summary><span>See the full story</span></summary>
+      <div class="case-body">
+        <div class="copy"><p dir="auto">The hard part is making people care.</p>
+<p dir="auto">With Al Qasr Group, the work moved across multiple real-estate projects and audiences.</p>
+<p dir="auto">The challenge was bigger than writing captions.</p>
+<p dir="auto">I worked across Arabic and English content, campaigns, podcast development, production, visual direction, content calendars, scripts, sales communication, and content insights.</p>
+<p dir="auto">The portfolio of projects included Sports City, Crowne Plaza, Batumi Resort, Capital Tower, Diamond, and Retaj Village.</p>
+<p dir="auto">Different projects.</p>
+<p dir="auto">Different audiences.</p>
+<p dir="auto">Different selling points.</p>
+<p dir="auto">But one responsibility remained the same:</p>
+<p dir="auto">Turn the business into a story people can understand.</p>
+<p dir="auto">The content had to balance information with aspiration, investment logic with emotion, and project features with reasons to care.</p></div>
+        <p class="role" dir="auto"><span class="lbl">MY ROLE</span>Content Strategy · Arabic &amp; English Copywriting · Campaigns · Podcast Development · Scripts · Visual Direction · Production · Sales Communication · Content Insights</p>
+        <div class="result"><span class="lbl">THE RESULT</span><div class="res-prose"><p dir="auto">We gave six projects,</p><p dir="auto">Sports City, Crowne Plaza, Batumi Resort, Capital Tower, Diamond and Retaj Village,</p><p dir="auto">one clear story each.</p></div></div>
+        <blockquote><p dir="auto">In a crowded market, the differentiator isn't always what you sell.</p><p dir="auto">Sometimes it's how clearly you can make people see its value.</p></blockquote>
+      </div>
+    </details>
+  </article>
+
+  <article class="case" id="case-05">
+    <div class="case-head">
+      <span class="num">05</span>
+      <h3 dir="auto">Elidex</h3>
+    </div>
+    <p class="lead" dir="auto">Strategy becomes real when someone has to turn it into Monday morning's content.</p>
+    <div class="case-media">
+      <figure class="main"><img src="https://sanaye3y-elmohtawa.github.io/assets/elidex-1-BC2IEVfS.jpg" alt="" loading="lazy"></figure>
+      <div class="strip"><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/elidex-2-ZbsoThjs.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/elidex-3-Bnb7SOmr.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/elidex-4-CWSgwc2z.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/elidex-5-CZpjz1Gc.jpg" alt="" loading="lazy"></figure></div>
+    </div>
+    <details>
+      <summary><span>See the full story</span></summary>
+      <div class="case-body">
+        <div class="copy"><p dir="auto">ELIDEX is a European surfaces and finishing brand positioned around a new era of design and quality.</p>
+<p dir="auto">Here, I worked beyond the post.</p>
+<p dir="auto">I owned the strategic thinking and planning, developed the brand's verbal direction, and translated that thinking into content.</p>
+<p dir="auto">Then I worked across the execution layer — directing design, editing, and media buying.</p>
+<p dir="auto">The content had to communicate quality without sounding like every other premium finishing brand.</p>
+<p dir="auto">That meant building language around ideas such as:</p>
+<ul class="ticks"><li dir="auto">“True beauty challenges time.”</li><li dir="auto">“Exceptional quality starts at the source.”</li><li dir="auto">“Luxury begins with visual purity.”</li><li dir="auto">Simple lines</li></ul>
+<p dir="auto">But each one had to carry the positioning.</p></div>
+        <p class="role" dir="auto"><span class="lbl">MY ROLE</span>Content Strategy · Content Marketing · Verbal Identity · Planning · Creative Direction · Design Direction · Editing Direction · Media Buying Direction</p>
+        <div class="result"><span class="lbl">THE RESULT</span><div class="res-prose"><p dir="auto">We built ELIDEX’s verbal direction</p><p dir="auto">and carried it into live posts, design, editing and media buying.</p></div></div>
+        <blockquote><p dir="auto">Strategy isn't the document you finish before the work begins.</p><p dir="auto">It's the thinking that survives all the way into the final piece of content.</p></blockquote>
+      </div>
+    </details>
+  </article>
+
+  <article class="case" id="case-06">
+    <div class="case-head">
+      <span class="num">06</span>
+      <h3 dir="auto">Super Car Care</h3>
+    </div>
+    <p class="lead" dir="auto">Premium brands don't need louder content.</p>
+    <div class="case-media">
+      <figure class="main"><img src="https://sanaye3y-elmohtawa.github.io/assets/scc-1-CNT1Vrmi.jpg" alt="" loading="lazy"></figure>
+      <div class="strip"><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/scc-2-DEMlREcZ.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/scc-3-gtncmeV6.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/scc-4-Cr-it6U7.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/scc-5-BEbIko8H.jpg" alt="" loading="lazy"></figure></div>
+    </div>
+    <details>
+      <summary><span>See the full story</span></summary>
+      <div class="case-body">
+        <div class="copy"><p dir="auto">They need sharper language.</p>
+<p dir="auto">Super Car Care needed to communicate protection, comfort, appearance, and premium automotive care without falling into the usual “your car deserves the best” language.</p>
+<p dir="auto">So the content started with the customer's actual experience.</p>
+<p dir="auto">A new scratch.</p>
+<p dir="auto">A car heating up under the summer sun.</p>
+<p dir="auto">A shine that disappears after every wash.</p>
+<p dir="auto">A long journey leaving its mark.</p>
+<p dir="auto">Instead of starting with the product, we started with the problem the customer already felt.</p>
+<p dir="auto">Then we built the brand's verbal identity around it.</p></div>
+        <p class="role" dir="auto"><span class="lbl">MY ROLE</span>Content Strategy · Content Marketing · Verbal Identity · Copywriting · Design Direction · Moderation Direction · Editing Direction · Media Buying</p>
+        <div class="result"><span class="lbl">THE RESULT</span><div class="res-prose"><p dir="auto">The work went beyond creating engaging posts.</p><p dir="auto">Through more relevant offers and customer-focused communication, we helped drive a significant increase in sales.</p><p dir="auto">At the same time, we built a stronger social media presence for the brand and developed a valuable collection of digital assets that gave Super Car Care a more consistent and recognizable identity online.</p></div></div>
+        <blockquote><p dir="auto">Premium positioning isn't built by repeatedly calling a service premium.</p><p dir="auto">It's built by showing customers the difference that quality makes — through the details they experience, the problems they face, and the care their cars receive.</p></blockquote>
+      </div>
+    </details>
+  </article>
+
+  <article class="case" id="case-07">
+    <div class="case-head">
+      <span class="num">07</span>
+      <h3 dir="auto">Aljamea Academy × Mr. Mohamed Shehata</h3>
+    </div>
+    <p class="lead" dir="auto">One educational business. Two faces. One content challenge.</p>
+    <div class="case-media">
+      <figure class="main"><img src="https://sanaye3y-elmohtawa.github.io/assets/jam3-stats-DLoiPYo5.jpg" alt="" loading="lazy"></figure>
+      <div class="strip"><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/jam-fb-3-B6hnFM6D.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/jam-fb-6-CI7M_4G0.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/jam-fb-13-zrE0_Tkn.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/sheh-fb-4-CjQ_fDdn.jpg" alt="" loading="lazy"></figure></div>
+    </div>
+    <details>
+      <summary><span>See the full story</span></summary>
+      <div class="case-body">
+        <div class="copy"><p dir="auto">Aljamea Academy was the platform.</p>
+<p dir="auto">Mr. Mohamed Shehata was the educator and personal brand behind part of that ecosystem.</p>
+<p dir="auto">My work covered both sides of the equation:</p>
+<ul class="ticks"><li dir="auto">Content strategy</li><li dir="auto">Term-based content plans</li><li dir="auto">Competitor analysis</li><li dir="auto">Scripts</li><li dir="auto">Copywriting</li><li dir="auto">Shooting plans</li></ul>
+<p dir="auto">And content direction.</p>
+<p dir="auto">For Mr. Mohamed Shehata's personal brand, the documented Facebook insights showed:</p>
+<ul class="ticks"><li dir="auto">901,941 views</li></ul>
+<p dir="auto">and a 279.8% increase compared with the previous period.</p>
+<p dir="auto">The work wasn't about producing educational content for the sake of education.</p>
+<p dir="auto">It was about finding ways to make education easier to understand, easier to engage with, and easier to choose.</p>
+<p dir="auto">From content about saving money on private lessons to content built around students' everyday frustrations, the strategy connected the audience's problems to the platform's value.</p></div>
+        <p class="role" dir="auto"><span class="lbl">MY ROLE</span>Content Strategy · Content Planning · Competitor Analysis · Copywriting · Scripts · Shooting Direction · Content Marketing</p>
+        <div class="result"><span class="lbl">THE RESULT</span><div class="stats"><div class="stat"><b dir="auto">3,579,422</b><span dir="auto">FACEBOOK VIEWS (UP 154%)</span></div><div class="stat"><b dir="auto">199,827</b><span dir="auto">INTERACTIONS (UP 152%)</span></div><div class="stat"><b dir="auto">8,192</b><span dir="auto">NET NEW FOLLOWERS (UP 176%)</span></div><div class="stat"><b dir="auto">31.3K</b><span dir="auto">YOUTUBE VIEWS</span></div><div class="stat"><b dir="auto">326.4</b><span dir="auto">WATCH HOURS</span></div><div class="stat"><b dir="auto">1.3K+</b><span dir="auto">SUBSCRIBERS</span></div><div class="stat"><b dir="auto">5,676</b><span dir="auto">STUDENTS</span></div><div class="stat"><b dir="auto">132</b><span dir="auto">STUDY SUBJECTS</span></div></div><div class="res-prose"><p dir="auto">Aljamea Academy, July 2025 to February 2026.</p><p dir="auto">These results were achieved within 7 months.</p><p dir="auto">FACEBOOK:</p><p dir="auto">3,579,422 views (up 154%), 199,827 interactions (up 152%) and 8,192 net new followers (up 176%).</p><p dir="auto">YOUTUBE:</p><p dir="auto">31.3K views, 326.4 watch hours and 1.3K+ subscribers.</p><p dir="auto">THE PLATFORM:</p><p dir="auto">5,676 students, 132 study subjects and a 4.5 average rating.</p><p dir="auto">Mr. Mohamed Shehata’s personal brand reached 901,941 Facebook views, up 279.8% on the previous period.</p></div></div>
+        <blockquote><p dir="auto">Educational content doesn't have to feel like a lesson.</p><p dir="auto">Sometimes, the best way to teach is to first understand what the student is already thinking.</p></blockquote>
+      </div>
+    </details>
+  </article>
+
+  <article class="case" id="case-08">
+    <div class="case-head">
+      <span class="num">08</span>
+      <h3 dir="auto">German Gateway</h3>
+    </div>
+    <p class="lead" dir="auto">Conversion starts long before the CTA.</p>
+    <div class="case-media">
+      <figure class="main"><img src="https://sanaye3y-elmohtawa.github.io/assets/gg-1-iid6cWhn.jpg" alt="" loading="lazy"></figure>
+      <div class="strip"><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/gg-2-CHB2curu.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/gg-3-DdBTtSlY.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/gg-4-Br_6KgLl.jpg" alt="" loading="lazy"></figure><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/gg-5-UZ6IDN9h.jpg" alt="" loading="lazy"></figure></div>
+    </div>
+    <details>
+      <summary><span>See the full story</span></summary>
+      <div class="case-body">
+        <div class="copy"><p dir="auto">German Gateway is a German-language and TELC exam center in Egypt.</p>
+<p dir="auto">The problem wasn't a lack of information.</p>
+<p dir="auto">Potential students already had questions:</p>
+<p dir="auto">Which exam should I take?</p>
+<p dir="auto">What if I fail?</p>
+<p dir="auto">What about the blocked sections?</p>
+<p dir="auto">Am I wasting my time and money?</p>
+<p dir="auto">Can I prepare properly?</p>
+<p dir="auto">So instead of writing generic educational posts, I built content around those objections.</p>
+<p dir="auto">The work included conversion copywriting, content production, copy angles, tone of voice, and before/after copy development.</p>
+<p dir="auto">The resulting content tackled real decision barriers:</p>
+<ul class="ticks"><li dir="auto">“Not every place is right for your TELC exam.”</li><li dir="auto">“Don't waste your time, money, and effort.”</li><li dir="auto">“The part that makes most people fail.”</li><li dir="auto">“Can you prepare for TELC on your own?”</li></ul>
+<p dir="auto">The content wasn't trying to sound clever.</p>
+<p dir="auto">It was trying to remove doubt.</p></div>
+        <p class="role" dir="auto"><span class="lbl">MY ROLE</span>Conversion Copywriting · Content Production · Copy Angles · Tone of Voice · Objection Handling</p>
+        <div class="result"><span class="lbl">THE RESULT</span><div class="res-prose"><p dir="auto">We built German Gateway’s content around the real doubts students had,</p><p dir="auto">so the decision already felt easier before the CTA.</p></div></div>
+        <blockquote><p dir="auto">A strong CTA doesn't rescue weak copy.</p><p dir="auto">The decision should already feel easier before the CTA appears.</p></blockquote>
+      </div>
+    </details>
+  </article>
+
+  <article class="case" id="case-09">
+    <div class="case-head">
+      <span class="num">09</span>
+      <h3 dir="auto">ربيع الجمهودي<br>Mr. Rabea Elgamhoudy</h3>
+    </div>
+    <p class="lead" dir="auto">At some point, content stops being about writing.</p>
+    <div class="case-media">
+      <figure class="main"><img src="https://sanaye3y-elmohtawa.github.io/assets/rabie-short-UTzFyI7ogeA-B7u4uRkz.jpg" alt="" loading="lazy"></figure>
+      <div class="strip"><figure><img src="https://sanaye3y-elmohtawa.github.io/assets/rabie-short-6fUDoh013BU-CNKs6n05.jpg" alt="" loading="lazy"></figure></div>
+    </div>
+    <details>
+      <summary><span>See the full story</span></summary>
+      <div class="case-body">
+        <div class="copy"><p dir="auto">It becomes about building the machine behind the writing.</p>
+<p dir="auto">Mr. Rabea Elgamhoudy was the project where my role expanded from content creation into content leadership.</p>
+<p dir="auto">I was responsible for managing and directing the marketing and production process across:</p>
+<ul class="ticks"><li dir="auto">Scripts</li><li dir="auto">The educational platform</li><li dir="auto">YouTube</li><li dir="auto">Social media</li><li dir="auto">Influencer partnerships</li><li dir="auto">Events</li></ul>
+<p dir="auto">This wasn't one campaign.</p>
+<p dir="auto">It was an entire content ecosystem.</p>
+<p dir="auto">One of the clearest examples was the YouTube growth.</p>
+<p dir="auto">The channel grew from around 9K subscribers to more than 70K during the period I was responsible for it.</p>
+<p dir="auto">Social growth was reported at around 700%.</p>
+<p dir="auto">Platform subscriptions grew by more than 900%.</p>
+<p dir="auto">And individual pieces of content reached:</p>
+<ul class="ticks"><li dir="auto">210K views</li><li dir="auto">109,493 views</li><li dir="auto">20,185 views</li><li dir="auto">15,688 views</li></ul>
+<p dir="auto">The work included campaign planning, scripts, content series, educational content, Ramadan study plans, college-selection interviews, revision campaigns, and more.</p>
+<p dir="auto">The point wasn't simply to make videos.</p>
+<p dir="auto">It was to create a system where content could keep moving the business forward.</p></div>
+        <p class="role" dir="auto"><span class="lbl">MY ROLE</span>Content Leadership · Marketing Team Direction · Production Direction · YouTube Strategy · Social Media · Scripts · Influencer Partnerships · Campaigns · Educational Content</p>
+        <div class="result"><span class="lbl">THE RESULT</span><div class="stats"><div class="stat"><b dir="auto">1.6M</b><span dir="auto">FACEBOOK VIEWS IN THE FIRST 90 DAYS (UP 669%)</span></div></div><div class="res-prose"><p dir="auto">9K → 70K</p><p dir="auto">YOUTUBE SUBSCRIBERS</p><p dir="auto">700%</p><p dir="auto">SOCIAL GROWTH</p><p dir="auto">900%</p><p dir="auto">PLATFORM SUBSCRIPTIONS GROWTH</p><p dir="auto">YouTube grew from around 9K to more than 70K subscribers.</p><p dir="auto">On Facebook, the first 90 days reached 1.6M views, up 669%.</p><p dir="auto">Social growth was reported at around 700%,</p><p dir="auto">and platform subscriptions grew by more than 900%.</p></div></div>
+        <blockquote><p dir="auto">A good copywriter can write the piece.</p><p dir="auto">A strong content leader can build the system that keeps producing the pieces.</p></blockquote>
+      </div>
+    </details>
+  </article>
+  </div>
+</section>
+
+<section class="who" id="who">
+  <div class="wrap">
+    <p class="eyebrow">WHAT THESE PROJECTS HAVE IN COMMON</p>
+    <p class="big" dir="auto">Different industries.</p><p class="big" dir="auto">Different audiences.</p><p class="big" dir="auto">Different challenges.</p>
+    <div class="steps"><p class="step" dir="auto">But every project starts with the same question:</p><p class="step" dir="auto">Why should people care?</p><p class="step" dir="auto">Start with the business.</p><p class="step" dir="auto">Understand the audience.</p><p class="step" dir="auto">Find the tension.</p><p class="step" dir="auto">Build the story.</p><p class="step" dir="auto">Choose the right angle.</p><p class="step" dir="auto">Give the brand a voice.</p><p class="step" dir="auto">Turn the strategy into execution.</p><p class="step" dir="auto">Then measure what happened.</p></div>
+    <div style="margin-top:28px"><p class="end" dir="auto">That's the part of content marketing I care about most.</p><p class="end" dir="auto">Not producing more content.</p><p class="end" dir="auto">Producing content with a reason to exist.</p></div>
+  </div>
+</section>
+
+<section class="caps" id="caps">
+  <div class="wrap">
+    <p class="eyebrow" style="text-transform:uppercase">What I bring to the table</p>
+    <div class="caps-grid"><li><span class="n">01</span><h3 dir="auto">Strategy</h3><p dir="auto">Before creating content, I need to know where the business is going, who it's trying to reach, and what's standing in the way. That's where I build the content strategy.</p></li>
+<li><span class="n">02</span><h3 dir="auto">Copywriting</h3><p dir="auto">I turn briefs, ideas, and product features into words people can understand, connect with, and act on — whether it's a brand story, a social post, or a sales message.</p></li>
+<li><span class="n">03</span><h3 dir="auto">Storytelling</h3><p dir="auto">Every brand has something worth telling. I find the angle that makes people care, then shape it into a story they want to follow.</p></li>
+<li><span class="n">04</span><h3 dir="auto">Verbal Identity</h3><p dir="auto">I define how a brand speaks — its tone, language, and personality — so it sounds like the same brand across every touchpoint.</p></li>
+<li><span class="n">05</span><h3 dir="auto">Creative Direction</h3><p dir="auto">I take an idea beyond the words, shaping how it should look, feel, and come to life through visuals and content formats.</p></li>
+<li><span class="n">06</span><h3 dir="auto">Content Leadership</h3><p dir="auto">I can take ownership of the bigger picture: bringing people together, setting the direction, managing the workflow, and making sure the work gets done right.</p></li></div>
+  </div>
+</section>
+
+<section class="brands" id="brands">
+  <div class="wrap">
+    <h2 dir="auto">40+ brands.</h2>
+    <p class="sub" dir="ltr">Different markets.</p>
+    <p class="sub" dir="ltr">One way of thinking.</p>
+    <div class="logos"><img src="/assets/abwaab-logo-BZk3rvXi.jpg" alt="" loading="lazy">
+<img src="/assets/moqawel-logo-cTb0AzL9.png" alt="" loading="lazy">
+<img src="/assets/almomtaz-logo-BCX77vXa.jpg" alt="" loading="lazy">
+<img src="/assets/talabat-logo-BhyKBohL.jpg" alt="" loading="lazy">
+<img src="/assets/bariq-logo-gLSuq0wW.png" alt="" loading="lazy">
+<img src="/assets/bunyan-logo-ByGcgDRI.jpg" alt="" loading="lazy">
+<img src="/assets/shopya-logo-FB05DAW9.png" alt="" loading="lazy">
+<img src="/assets/ondig-logo-BUKOZPkR.jpg" alt="" loading="lazy">
+<img src="/assets/newtown-logo-BQKHfIWt.jpg" alt="" loading="lazy">
+<img src="/assets/mpa-logo-BmiP2dbf.jpg" alt="" loading="lazy">
+<img src="/assets/sakkary-logo-C1wkEe6k.png" alt="" loading="lazy">
+<img src="/assets/quranic-logo-wBN6u883.jpg" alt="" loading="lazy">
+<img src="/assets/rockcoating-logo-BbWSvg_L.png" alt="" loading="lazy">
+<img src="/assets/tlogaui-logo-GJsTGCw8.jpg" alt="" loading="lazy">
+<img src="/assets/rabia-logo-BV5aHofE.jpg" alt="" loading="lazy">
+<img src="/assets/calo-logo-BGFsyAzM.jpg" alt="" loading="lazy">
+<img src="/assets/maria-logo-Bg1SG4Zv.jpg" alt="" loading="lazy">
+<img src="/assets/qatra-logo-CjIxWZGC.jpg" alt="" loading="lazy">
+<img src="/assets/ghaya-logo-CCoERBn7.jpg" alt="" loading="lazy">
+<img src="/assets/jam3-logo-YTWvL7LB.jpg" alt="" loading="lazy">
+<img src="/assets/shehata-logo-_yx9kznO.jpg" alt="" loading="lazy">
+<img src="/assets/gg-logo-CalC0hB_.jpg" alt="" loading="lazy">
+<img src="/assets/altaey-logo-C3euMeGf.jpg" alt="" loading="lazy">
+<img src="/assets/osman-logo-B4BvZ1BA.jpg" alt="" loading="lazy">
+<img src="/assets/linguaviva-logo-C4PAxT7l.jpg" alt="" loading="lazy">
+<img src="/assets/qasr-logo-DvJSrYFd.png" alt="" loading="lazy">
+<img src="/assets/peakstudio-logo-F4lhRzZe.jpg" alt="" loading="lazy">
+<img src="/assets/royalsteel-logo-DNCv8s7X.jpg" alt="" loading="lazy">
+<img src="/assets/elidex-logo-9qHbVP2Y.jpg" alt="" loading="lazy">
+<img src="/assets/scc-logo-Bc6Gdf8P.jpg" alt="" loading="lazy">
+<img src="/assets/lonib-logo-DOZLikx0.png" alt="" loading="lazy">
+<img src="/assets/smt-logo-BX7CCBoG.jpg" alt="" loading="lazy">
+<img src="/assets/iaspis-logo-EDSiFnMk.jpg" alt="" loading="lazy">
+<img src="/assets/saeh-logo-C9jKDycZ.png" alt="" loading="lazy">
+<img src="/assets/khair-logo-DNcsOylb.jpg" alt="" loading="lazy">
+<img src="/assets/taqweem-logo-DfCT0ONc.png" alt="" loading="lazy">
+<img src="/assets/moftaahk-logo-BNWVc1IZ.jpg" alt="" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 dir="auto">IF YOU HAVE SOMETHING WORTH SAYING,<br>LET'S MAKE SURE PEOPLE REMEMBER IT.</h2>
+    <p class="word">صنايعي المحتوى</p>
+    <p class="roles">CONTENT STRATEGIST · CONTENT MARKETER · CONTENT LEAD</p>
+    <div class="links">
+      <a href="mailto:mustafa.mahmoud1412@gmail.com">mustafa.mahmoud1412@gmail.com</a>
+      <a href="https://wa.me/201010975046">01010975046</a>
+      <a href="https://www.linkedin.com/in/sanaye3yelmohtawa/">LinkedIn</a>
+      <a href="https://www.facebook.com/Sanaye3yElMohtawa">Facebook</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function(){
+  var word=document.getElementById('word');
+  var hero=document.getElementById('hero');
+  var topbar=document.getElementById('top');
+  var hint=document.getElementById('hint');
+  var nav=topbar.querySelector('nav');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function metrics(){
+    var vw=window.innerWidth, vh=window.innerHeight;
+    var wr=word.getBoundingClientRect();
+    var fs=parseFloat(getComputedStyle(word).fontSize);
+    // hero: centred
+    var w0=word.offsetWidth, h0=word.offsetHeight;
+    var x0=(vw-w0)/2, y0=(vh-h0)/2 - vh*0.04;
+    // dock: header slot at the right (RTL start edge)
+    var pad=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--pad'))||30;
+    var dockSize=17;
+    var k=dockSize/fs;
+    var x1=vw-pad-w0*k, y1=(64-h0*k)/2;
+    return {x0:x0,y0:y0,x1:x1,y1:y1,k:k,vh:vh};
+  }
+  var m=metrics();
+  var range=0;
+  function measure(){ m=metrics(); range=Math.max(1, window.innerHeight*0.9); }
+  measure();
+  window.addEventListener('resize',function(){ measure(); onScroll(); });
+
+  function onScroll(){
+    var y=window.scrollY||window.pageYOffset;
+    var p=Math.min(1,Math.max(0,y/range));
+    var e=p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2; // easeInOutQuad
+    var tx=m.x0+(m.x1-m.x0)*e;
+    var ty=m.y0+(m.y1-m.y0)*e;
+    var k=1+(m.k-1)*e;
+    word.style.transform='translate('+tx+'px,'+ty+'px) scale('+k+')';
+    if(p>0.02) topbar.classList.add('solid'); else topbar.classList.remove('solid');
+    if(hint){ if(p>0.35) hint.classList.add('off'); else hint.classList.remove('off'); }
+    if(p>0.92) nav.style.pointerEvents='auto';
+  }
+  if(reduce){
+    // static: word docked in the header, content immediately
+    word.style.transform='translate('+(window.innerWidth-parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--pad')||30)-word.offsetWidth*(17/parseFloat(getComputedStyle(word).fontSize)))+'px,'+((64-word.offsetHeight*(17/parseFloat(getComputedStyle(word).fontSize)))/2)+'px) scale('+(17/parseFloat(getComputedStyle(word).fontSize))+')';
+    topbar.classList.add('solid'); if(hint) hint.style.display='none';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+})();
+</script>
+</body>
+</html>
